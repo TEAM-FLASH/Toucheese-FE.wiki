@@ -15,7 +15,7 @@
     </ul>
   </li>
 
-  <li><a href="">SEO 최적화 및 메타태그 동적 생성</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/SEO-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%A9%94%ED%83%80%ED%83%9C%EA%B7%B8-%EB%8F%99%EC%A0%81-%EC%83%9D%EC%84%B1">SEO 최적화 및 메타태그 동적 생성</a></li>
 
   <li><a href="">SNS 로그인</a></li>
 
