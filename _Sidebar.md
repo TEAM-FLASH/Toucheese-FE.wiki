@@ -9,7 +9,7 @@
     성능 최적화
     <ul>
       <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EA%B2%B0%EC%A0%9C-%EC%A7%84%ED%96%89%EC%A4%91-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B7%A8%EC%86%8C-%EC%8B%9C-%EB%A1%9C%EB%94%A9-%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%B5%9C%EC%A0%81%ED%99%94">결제 진행중 사용자 취소 시 로딩 플로우 최적화</a></li>
-      <li><a>리스트 가상화</a></li>
+      <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%83%81%ED%99%94">리스트 가상화</a></li>
       <li><a>스와이퍼 아이템 최대 3개씩 노출</a></li>
       <li><a>유저 접근 환경별 이미지 최적화</a></li>
     </ul>
