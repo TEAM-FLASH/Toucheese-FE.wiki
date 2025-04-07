@@ -1,13 +1,12 @@
 # Toucheese-FE
 
-<img src='https://github-production-user-asset-6210df.s3.amazonaws.com/92114270/430810646-5601ae0a-b773-47c0-b81c-5804fdcb32ce.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20250407%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250407T062321Z&X-Amz-Expires=300&X-Amz-Signature=5611e0bf049b1969c5e78bfd40ad608c1b427a0bc101e0b45b118b69025cd976&X-Amz-SignedHeaders=host' />
+<img src='https://github.com/user-attachments/assets/92850a4a-0ab6-448a-b74b-1114aef44479' />
 
-다양한 스튜디오를 한 곳에서 모아보고 비교하며 간편하게 예약할 수 있는 스튜디오 예약 플랫폼
-
-<br />
+### 다양한 스튜디오를 한 곳에서 모아보고 비교하며 간편하게 예약할 수 있는 스튜디오 예약 플랫폼 
 
 [터치즈 방문하기](https://toucheese-flash.store/)
 
+**[테스트 계정]**
 ```
 id : toucheese@gmail.com
 pw: 1q2w3e4r1!
