@@ -59,9 +59,9 @@
 
 <br />
 
-##### 3) 개선 내용
+##### 3) 개선내용
 
-**`개선내용`** : 브라우저 초기 렌더링 시 다음과 같이 렌더링 성능과 초기 로딩 속도 개선
+**`개선내용`** : 브라우저 초기 렌더링 시 다음과 같이 렌더링 성능과 초기 로딩 속도 개선<br />
 
 - 네트워크 요청 시간 : **2.13초 -> 0.88초**로 감소
 - 리소스 양 : **24.3MB -> 2.5MB**로 감소
@@ -76,13 +76,12 @@
 
 ##### 1) 의도
 
-<code style="font-weight: 600; color: #051766;">상황</code> 사용자에게 구글 계정을 활용한 간편 로그인 기능 제공
-<code style="font-weight: 600; color: #051766;">방법</code> Front-end 측면의 소셜 로그인 구현 방법을 파악하고, 구글 로그인 환경 구성
-<br />
+**`상황`** : 사용자에게 구글 계정을 활용한 간편 로그인 기능 제공<br />
+**`방법`** : Front-end 측면의 소셜 로그인 구현 방법을 파악하고, 구글 로그인 환경 구성<br />
 
 ##### 2) 구현방법
 
-<code style="font-weight: 600; color: #051766;">구현방법</code>
+**`구현방법`**
 ① 로그인 페이지에서 Google OAuth 2.0 서버로 리디렉션
 
 ```tsx
@@ -129,16 +128,17 @@ const handleLogin = async (accessToken: string) => {
 
 ##### 1) 의도
 
-<code style="font-weight: 600; color: #051766;">상황</code> 사용자에게 간단한 메시지를 전달할 수 있는 토스트 메시지 구현
-<code style="font-weight: 600; color: #051766;">처음에 고려한 방법</code> Modal과 같은 방식으로 Toast 메시지 호출
-<code style="font-weight: 600; color: #051766;">문제점</code> DOM 트리 상에서 CSS 스타일 중복 등 예기치 못한 변수 발생
-<code style="font-weight: 600; color: #051766;">해결방안</code> React의 createPortalAPI를 활용
-<br />
+**`상황`** : 사용자에게 간단한 메시지를 전달할 수 있는 토스트 메시지 구현<br />
+**`처음에 고려한 방법`** : Modal과 같은 방식으로 Toast 메시지 호출<br />
+**`문제점`** : DOM 트리 상에서 CSS 스타일 중복 등 예기치 못한 변수 발생<br />
+**`해결방안`** : React의 createPortalAPI를 활용<br />
+
 
 ##### 2) 구현방법
 
-<code style="font-weight: 600; color: #051766;">구현방법</code>
-① <code style="color: #FF576B;">root</code> 영역이 아닌 <code style="font-weight: 600; color: #FF576B;">toast-portal</code>이라는 다른 영역(`div`)에 컴포넌트를 렌더링
+**`구현방법`**
+
+① `root` 영역이 아닌 **`toast-portal`**이라는 다른 영역(`div`)에 컴포넌트를 렌더링
 
 ```tsx
 import { createPortal } from 'react-dom';
@@ -170,6 +170,7 @@ export default Toast;
 <div>
   <img width="300" src="https://private-user-images.githubusercontent.com/84115816/430720072-428dbe35-f017-481e-977e-ffe5ee41ecac.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5NTY2OTcsIm5iZiI6MTc0Mzk1NjM5NywicGF0aCI6Ii84NDExNTgxNi80MzA3MjAwNzItNDI4ZGJlMzUtZjAxNy00ODFlLTk3N2UtZmZlNWVlNDFlY2FjLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDE2MTk1N1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkYjVjZDAzZDhiYzljOTcyZGNhNmYwMzgwMGU5MGY3YTRjNzAyYWRlYmY5NDVkOWNkMjQ0OWFhZjM0ZmVlMjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.ny9jhsk6DjOEFWBOOWatrsW9uDD9Dnp9bANlfgTSpeg" />
 </div>
+
 ② 토스트 메시지를 간편하게 호출하고, id에 따라 여러 개의 메시지를 관리할 수 있는 <code style="color: #FF576B;">useToast</code> 훅 설계
 
 ```tsx
@@ -202,7 +203,7 @@ const openToast = useToast();
 </button>;
 ```
 
-<code style="font-weight: 600; color: #051766;">결과물</code>
+**`결과물`**
 
 <div>
   <img width="200" src="https://private-user-images.githubusercontent.com/84115816/430718667-4318195a-8e42-4cdb-b1dd-e71e693c7c65.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5NTU0NjksIm5iZiI6MTc0Mzk1NTE2OSwicGF0aCI6Ii84NDExNTgxNi80MzA3MTg2NjctNDMxODE5NWEtOGU0Mi00Y2RiLWIxZGQtZTcxZTY5M2M3YzY1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDE1NTkyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTUwNDE2ZjM4MTJiMWI5NmMyN2IwMjgyMmNkNmU3ZGI0NDFkNWY2NjcyNTgwMmU5MTY0ZjhhODg2NGViYWVhMDMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.P_OoRDblPpeDc-Q8Gvlfn8EsmG40HDJKgVh9q-3Ooto" />
