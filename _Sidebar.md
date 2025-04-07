@@ -1,9 +1,9 @@
 <h1><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki">🏠 Home</a></h1>
 <h1><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%B4%EC%8A%88%EC%99%80-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95">🧑🏻‍💻 기술적 이슈와 해결 과정</a></h1>
 <b><ol>
-  <li><a>디자인 시스템 설계</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84">디자인 시스템 설계</a></li>
 
-  <li><a>에러 바운더리</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%97%90%EB%9F%AC-%EB%B0%94%EC%9A%B4%EB%8D%94%EB%A6%AC">에러 바운더리</a></li>
 
   <li>
     성능 최적화
