@@ -24,9 +24,9 @@
     <ul>
       <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%ED%86%A0%EC%8A%A4%ED%8A%B8(Toast)-%EB%A9%94%EC%8B%9C%EC%A7%80">토스트(Toast) 메시지</a></li>
       <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EB%B0%94%ED%85%80%EC%8B%9C%ED%8A%B8-%EA%B5%AC%ED%98%84">바텀시트 구현</a></li>
-      <li><a href="">필터 상태 URL 반영 및 유지 기능 개발</a></li>
+      <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%ED%95%84%ED%84%B0-%EC%83%81%ED%83%9C-URL-%EB%B0%98%EC%98%81-%EB%B0%8F-%EC%9C%A0%EC%A7%80-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C">필터 상태 URL 반영 및 유지 기능 개발</a></li>
     </ul>
   </li>
 
-  <li><a href="">입력 검증 NPM 라이브러리 개발을 통한 DX 향상</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%9E%85%EB%A0%A5-%EA%B2%80%EC%A6%9D-NPM-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EA%B0%9C%EB%B0%9C%EC%9D%84-%ED%86%B5%ED%95%9C-DX-%ED%96%A5%EC%83%81">입력 검증 NPM 라이브러리 개발을 통한 DX 향상</a></li>
 </ol></b>
