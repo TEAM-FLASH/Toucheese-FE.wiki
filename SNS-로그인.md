@@ -27,7 +27,7 @@
 
 #### 구현내용
 
-① 구글 로그인 인증 코드 추출**
+① **구글 로그인 인증 코드 추출**
   - 사용자가 구글 로그인 버튼 클릭 시, 구글 OAuth 인증 페이지로 리디렉션
   - 로그인 완료 후, 구글에 설정해 둔 `redirect uri로 이동
 
@@ -45,7 +45,7 @@ const handleGoogleLogin = () => {
 | <img width="200" src="https://velog.velcdn.com/images/39busy/post/b34cd8d9-58ed-44cb-a185-40fb804a8625/image.png" /> | <img width="200" src="https://velog.velcdn.com/images/39busy/post/36b3ada7-6076-47ad-a43c-c3bdcd144b0f/image.png" /> | <img width="200" src="https://velog.velcdn.com/images/39busy/post/e502b53d-090d-40c5-9be4-94705ec124be/image.png" /> |
 
  
-② OAuth 2.0 서버 응답 내용을 바탕으로 백엔드에 로그인 요청
+② **OAuth 2.0 서버 응답 내용을 바탕으로 백엔드에 로그인 요청**
   - 주소창에서 액세스 토큰(access_token) 추출
   - 해당 토큰을 백엔드 API에 전달하여 사용자 정보 요청
 
