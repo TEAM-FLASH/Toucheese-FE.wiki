@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki">🏠 Home</a></h1>
 <h1><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%B4%EC%8A%88%EC%99%80-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95">🧑🏻‍💻 기술적 이슈와 해결 과정</a></h1>
-<ol>
+<b><ol>
   <li><a>디자인 시스템 설계</a></li>
   <br />
   <li><a>에러 바운더리</a></li>
@@ -29,4 +29,4 @@
   </li>
   <br />
   <li><a>입력 검증 NPM 라이브러리 개발을 통한 DX 향상</a></li>
-</ol>
+</ol></b>
