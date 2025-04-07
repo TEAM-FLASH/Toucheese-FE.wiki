@@ -23,7 +23,7 @@
     UI/UX 고려
     <ul>
       <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%ED%86%A0%EC%8A%A4%ED%8A%B8(Toast)-%EB%A9%94%EC%8B%9C%EC%A7%80">토스트(Toast) 메시지</a></li>
-      <li><a href="">바텀시트 구현</a></li>
+      <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EB%B0%94%ED%85%80%EC%8B%9C%ED%8A%B8-%EA%B5%AC%ED%98%84">바텀시트 구현</a></li>
       <li><a href="">필터 상태 URL 반영 및 유지 기능 개발</a></li>
     </ul>
   </li>
