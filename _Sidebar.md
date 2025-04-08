@@ -1,5 +1,5 @@
-<h1><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki">🏠 Home</a></h1>
-<h1>🧑🏻‍💻 기술적 이슈와 해결 과정</h1>
+<h2><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki">🏠 Home</a></h2>
+<h2>🧑🏻‍💻 기술적 이슈와 해결 과정</h2>
 <b><ol>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84">디자인 시스템 설계</a></li>
 
@@ -31,12 +31,12 @@
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%9E%85%EB%A0%A5-%EA%B2%80%EC%A6%9D-NPM-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EA%B0%9C%EB%B0%9C%EC%9D%84-%ED%86%B5%ED%95%9C-DX-%ED%96%A5%EC%83%81">입력 검증 NPM 라이브러리 개발을 통한 DX 향상</a></li>
 </ol></b>
 
-<h1>📱 컴포넌트 및 화면 구성 이미지</h1>
-<ul>
+<h2>📱 컴포넌트 및 화면 구성 이미지</h2>
+<b><ol>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%A7%80%EB%AF%BC-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">지민</a></li>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%9A%B0%EC%A4%91-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">우중</a></li>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EA%B2%BD%EB%AF%BC-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">경민</a></li>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%86%8C%EC%A0%95-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">소정</a></li>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%ED%9D%AC%EC%84%A0-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">희선</a></li>
   <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%A7%84%EC%9A%B1-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">진욱</a></li>
-</ul>
+</ol></b>
