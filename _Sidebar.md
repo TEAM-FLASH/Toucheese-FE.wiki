@@ -33,10 +33,10 @@
 
 <h2>📱 컴포넌트 이미지</h2>
 <b><ol>
-  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%A7%80%EB%AF%BC-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">지민</a></li>
-  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%9A%B0%EC%A4%91-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">우중</a></li>
-  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EA%B2%BD%EB%AF%BC-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">경민</a></li>
-  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%86%8C%EC%A0%95-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">소정</a></li>
-  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%ED%9D%AC%EC%84%A0-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">희선</a></li>
-  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%A7%84%EC%9A%B1-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80">진욱</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%A7%80%EB%AF%BC-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80">지민</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%9A%B0%EC%A4%91-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80">우중</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EA%B2%BD%EB%AF%BC-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80">경민</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%86%8C%EC%A0%95-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80">소정</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%ED%9D%AC%EC%84%A0-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80">희선</a></li>
+  <li><a href="https://github.com/TEAM-FLASH/Toucheese-FE/wiki/%EC%A7%84%EC%9A%B1-%E2%80%90-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80">진욱</a></li>
 </ol></b>
